@@ -260,7 +260,7 @@ export default function CheckoutView({
         </span>
       </header>
 
-      <div className="flex-1 px-4 pt-3.5 space-y-3.5">
+      <div className="px-4 pt-3.5 space-y-3.5">
         {/* 1. Delivery Address Card */}
         <section className="bg-white rounded-2xl border border-slate-200/80 p-3.5 shadow-2xs">
           <div className="flex items-start gap-2.5">

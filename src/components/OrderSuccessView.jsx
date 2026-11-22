@@ -17,7 +17,7 @@ export default function OrderSuccessView({ order, onResetSimulation }) {
   return (
     <div className="flex flex-col min-h-full bg-slate-50 pb-8">
       {/* Celebratory Header */}
-      <div className="shrink-0 bg-gradient-to-br from-emerald-600 via-emerald-600 to-teal-700 text-white px-5 pt-8 pb-10 text-center relative overflow-hidden">
+      <div className="bg-gradient-to-br from-emerald-600 via-emerald-600 to-teal-700 text-white px-5 pt-8 pb-10 text-center relative overflow-hidden">
         <div className="w-16 h-16 rounded-full bg-white/20 backdrop-blur-xs mx-auto flex items-center justify-center mb-3 animate-pop-in">
           <CheckCircle2 className="w-10 h-10 text-white" />
         </div>

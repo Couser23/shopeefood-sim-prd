@@ -247,7 +247,7 @@ export default function App() {
         {/* Centered Mobile Viewport Container (~412px–430px) */}
         <main
           ref={mainRef}
-          className="w-full max-w-[430px] min-h-screen sm:min-h-0 sm:h-[min(860px,calc(100vh-3rem))] sm:overflow-y-auto no-scrollbar bg-slate-50 sm:rounded-[34px] sm:shadow-2xl sm:shadow-slate-900/15 sm:border-[6px] sm:border-slate-900/90 relative"
+          className="w-full max-w-[430px] min-h-screen sm:min-h-0 sm:h-[min(860px,calc(100vh-3rem))] sm:overflow-y-auto no-scrollbar bg-slate-50 sm:rounded-[34px] sm:shadow-2xl sm:shadow-slate-900/15 sm:border-[6px] sm:border-slate-900/90 flex flex-col relative"
         >
           {view === 'explore' && (
             <ExploreView
