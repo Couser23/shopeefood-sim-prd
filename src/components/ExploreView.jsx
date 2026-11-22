@@ -172,7 +172,7 @@ export default function ExploreView({
           </div>
 
           {/* Preset Pills */}
-          <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+          <div className="flex flex-wrap items-center gap-1.5">
             {BUDGET_PRESETS.map((preset) => {
               const active = budgetPreset === preset.id;
               return (
@@ -180,7 +180,7 @@ export default function ExploreView({
                   key={preset.id}
                   type="button"
                   onClick={() => setBudgetPreset(preset.id)}
-                  className={`shrink-0 px-2.5 py-1.5 rounded-xl text-[11px] font-semibold transition-all cursor-pointer ${
+                  className={`px-2.5 py-1.5 rounded-xl text-[11px] font-semibold transition-all cursor-pointer ${
                     active
                       ? 'bg-[#ee4d2d] text-white shadow-xs'
                       : 'bg-slate-100 text-slate-600 hover:bg-slate-200/70'
@@ -221,7 +221,7 @@ export default function ExploreView({
       </section>
 
       {/* Category Chips */}
-      <div className="px-4 pt-3 flex items-center gap-2 overflow-x-auto no-scrollbar">
+      <div className="shrink-0 px-4 pt-3 flex flex-wrap items-center gap-1.5">
         {CATEGORIES.map((cat) => {
           const active = selectedCategory === cat.id;
           return (
@@ -229,7 +229,7 @@ export default function ExploreView({
               key={cat.id}
               type="button"
               onClick={() => setSelectedCategory(cat.id)}
-              className={`shrink-0 px-3 py-1.5 rounded-full text-xs font-semibold border transition-colors cursor-pointer ${
+              className={`px-3 py-1.5 rounded-full text-xs font-semibold border transition-colors cursor-pointer ${
                 active
                   ? 'bg-slate-900 text-white border-slate-900'
                   : 'bg-white text-slate-600 border-slate-200 hover:border-slate-300'
